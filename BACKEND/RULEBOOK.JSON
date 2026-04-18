@@ -1,0 +1,44 @@
+{
+  "frameworks": {
+    "GDPR": [
+      {
+        "id": "GDPR-01",
+        "category": "Data Breach Notification",
+        "description": "The policy must state that users and relevant authorities will be notified within 72 hours of a data breach.",
+        "target_keywords": ["72 hours", "breach", "notify", "notification", "supervisory authority", "leak"]
+      },
+      {
+        "id": "GDPR-02",
+        "category": "Right to Erasure",
+        "description": "The policy must clearly explain how a user can request their personal data be deleted or forgotten.",
+        "target_keywords": ["erasure", "delete", "forgotten", "remove", "withdraw consent", "opt-out"]
+      },
+      {
+        "id": "GDPR-03",
+        "category": "Data Retention",
+        "description": "The policy must specify exactly how long user data is stored and the criteria used to determine that period.",
+        "target_keywords": ["retention", "store", "keep", "period", "duration", "timeframe", "delete after"]
+      }
+    ],
+"NIST_CSF": [
+      {
+        "id": "NIST-01",
+        "category": "Access Control",
+        "description": "The policy must mention role-based access control (RBAC), least privilege, need to know basis, or multi-factor authentication (MFA) for internal systems.",
+        "target_keywords": ["access control", "MFA", "role-based", "least privilege", "need to know", "authentication", "authorized"]
+      },
+      {
+        "id": "NIST-02",
+        "category": "Data Encryption",
+        "description": "The policy must state that data is encrypted both 'at rest' and 'in transit' using SSL, TLS, or HTTPS.",
+        "target_keywords": ["encryption", "encrypted", "at rest", "in transit", "TLS", "SSL", "HTTPS", "secure connection"]
+      },
+      {
+        "id": "NIST-03",
+        "category": "Incident Response",
+        "description": "There must be a defined procedure or mention of an incident response plan for handling security events.",
+        "target_keywords": ["incident response", "IRP", "security event", "mitigation", "containment", "recovery", "disaster"]
+      }
+    ]
+  }
+}

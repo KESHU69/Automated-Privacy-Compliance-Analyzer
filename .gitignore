@@ -1,0 +1,10 @@
+# Python Virtual Environment
+venv/
+__pycache__/
+
+# Temporary Uploads
+BACKEND/temp_uploads/
+BACKEND/TEST_POLICIES/
+
+# OS generated files
+.DS_Store

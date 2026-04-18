@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APCA | Automated Privacy Compliance Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">Shield<span>AI</span></div>
+            <h1>Automated Privacy Compliance Analyzer</h1>
+            <p>Upload a corporate privacy policy (PDF) to audit against GDPR and NIST standards.</p>
+        </header>
+
+        <main id="upload-section" class="card fade-in">
+            <div class="upload-area" id="drop-zone">
+                <div class="upload-icon">📄</div>
+                <h3>Drag & Drop Policy Document</h3>
+                <p>or</p>
+                <input type="file" id="file-input" accept=".pdf" hidden>
+                <button class="btn-primary" onclick="document.getElementById('file-input').click()">Browse Files</button>
+                <p id="file-name" class="file-name"></p>
+            </div>
+            <button id="analyze-btn" class="btn-action" disabled>Run AI Audit</button>
+        </main>
+
+        <div id="loading-spinner" class="hidden">
+            <div class="spinner"></div>
+            <p>AI is analyzing semantic vectors...</p>
+        </div>
+
+        <section id="results-dashboard" class="hidden fade-in">
+            <h2>Audit Report</h2>
+            <div class="framework-grid">
+                <div class="framework-col">
+                    <h3 class="gdpr-title">🇪🇺 GDPR Compliance</h3>
+                    <div id="gdpr-results" class="results-list"></div>
+                </div>
+                <div class="framework-col">
+                    <h3 class="nist-title">🛡️ NIST CSF Compliance</h3>
+                    <div id="nist-results" class="results-list"></div>
+                </div>
+            </div>
+            <button class="btn-secondary" onclick="location.reload()">Audit Another Document</button>
+        </section>
+    </div>
+
+    <script src="SCRIPT.JS"></script>
+</body>
+</html>
